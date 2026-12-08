@@ -1,6 +1,6 @@
 cask "kubekubedashdash" do
-  version "1.39.0"
-  sha256 "5524ad2d55dcb6cfce8142175a9c2656fa534f0f942d1c2c50cfd49b9d8c12ac"
+  version "1.40.0"
+  sha256 "fff606a44db117d5b15e56261e9d945c31ba95bc18e581daba7ce99f291a72a7"
 
   url "https://github.com/beytullah-gunduz/kubekubedashdash/releases/download/v#{version}/KubeKubeDashDash-#{version}.dmg"
   name "KubeKubeDashDash"
